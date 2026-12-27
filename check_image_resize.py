@@ -5,8 +5,6 @@ from tensorflow.keras.preprocessing.image import load_img, img_to_array
 from tensorflow.image import resize
 import numpy as np
 
-import utils.transport
-import utils.session
 # Load an actual image (you can use your own file path)
 image_path = "/persistent/home/anik/Research/Jujube Leaf/Coding Files/boroi_pata/healty/IMG_20250318_131049.jpg"
 original_img = load_img(image_path)  # Loads image in PIL format
